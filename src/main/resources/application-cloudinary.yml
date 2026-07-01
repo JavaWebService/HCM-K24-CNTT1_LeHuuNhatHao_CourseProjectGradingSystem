@@ -1,0 +1,6 @@
+app:
+  storage:
+    cloudinary:
+      cloud-name: de25aywrd
+      api-key: "227111869129687"
+      api-secret: wEdFY7qJpJBlXSxsQFQwGHSNj6k
